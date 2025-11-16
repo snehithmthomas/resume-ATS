@@ -1,0 +1,7 @@
+streamlit
+pdfminer.six
+python-docx
+sentence-transformers
+fuzzywuzzy
+python-Levenshtein
+torch
